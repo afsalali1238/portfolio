@@ -20,6 +20,24 @@ export type Dispatch = {
 
 export const DISPATCHES: Dispatch[] = [
   {
+    number: "10",
+    date: "30 November 2026",
+    title: "The dream machine.",
+    subtitle:
+      "Why taste and better references beat 20 years of craft in the AI era: the machine brings the speed, we bring the reference.",
+    path: "/notes/the-dream-machine",
+    readTime: "4 min read",
+    words: "~800 words",
+    external: {
+      substack: "https://afsalali1238.substack.com",
+      medium: "https://medium.com/@afsalali1238/the-dream-machine-f14ff002b5b7",
+      linkedin: "https://www.linkedin.com/in/afsalali1238/",
+      twitter: "https://x.com/afsallali",
+    },
+    relatedWorks: [],
+    tags: ["Taste", "AI", "References", "Craft", "Shipping"],
+  },
+  {
     number: "09",
     date: "12 November 2026",
     title: "The Refraction of Thought.",
@@ -34,16 +52,7 @@ export const DISPATCHES: Dispatch[] = [
       linkedin: "https://www.linkedin.com/in/afsalali1238/",
       twitter: "https://x.com/afsallali",
     },
-    relatedWorks: [
-      "provia",
-      "pharmarab",
-      "physioarab",
-      "kine",
-      "nxtdoorchef",
-      "kasper",
-      "doomscholar",
-      "novibe",
-    ],
+    relatedWorks: [],
     tags: ["Manifesto", "Light & Prism", "Craft", "Philosophy", "Becoming"],
   },
   {
@@ -61,15 +70,7 @@ export const DISPATCHES: Dispatch[] = [
       linkedin: "https://www.linkedin.com/in/afsalali1238/",
       twitter: "https://x.com/afsallali",
     },
-    relatedWorks: [
-      "provia",
-      "pharmarab",
-      "physioarab",
-      "kine",
-      "nxtdoorchef",
-      "terrarium",
-      "novibe",
-    ],
+    relatedWorks: [],
     tags: ["Curiosity", "Frontier AI", "Operators", "Building in Public", "Dubai"],
   },
   {
@@ -87,7 +88,7 @@ export const DISPATCHES: Dispatch[] = [
       linkedin: "https://www.linkedin.com/in/afsalali1238/",
       twitter: "https://x.com/afsallali",
     },
-    relatedWorks: ["incubator", "novibe", "mindbench"],
+    relatedWorks: ["incubator", "novibe"],
     tags: ["Cognition", "Usage Limits", "Productivity", "Vibe Coding"],
   },
   {
@@ -105,7 +106,7 @@ export const DISPATCHES: Dispatch[] = [
       linkedin: "https://www.linkedin.com/in/afsalali1238/",
       twitter: "https://x.com/afsallali",
     },
-    relatedWorks: ["crafters-united", "provia", "nxtdoorchef"],
+    relatedWorks: ["craftersunited", "nxtdoorchef"],
     tags: ["Distribution", "Founder Ego", "Customer Validation", "Revenue"],
   },
   {
@@ -123,7 +124,7 @@ export const DISPATCHES: Dispatch[] = [
       linkedin: "https://www.linkedin.com/in/afsalali1238/",
       twitter: "https://x.com/afsallali",
     },
-    relatedWorks: ["nxtdoorchef", "kasper", "crafters-united"],
+    relatedWorks: ["nxtdoorchef", "kasper", "craftersunited"],
     tags: ["Hyperlocal", "WhatsApp", "Zero-Fee", "Logistics", "Dubai"],
   },
   {

@@ -17,6 +17,7 @@ import { Route as LabRefractionRouteImport } from './routes/lab/refraction'
 import { Route as NotesIndexRouteImport } from './routes/notes/index'
 import { Route as NotesThe15MinuteRuleRouteImport } from './routes/notes/the-15-minute-rule'
 import { Route as NotesTheCuriousCaseOfBuildingRouteImport } from './routes/notes/the-curious-case-of-building'
+import { Route as NotesTheDreamMachineRouteImport } from './routes/notes/the-dream-machine'
 import { Route as NotesTheEmpathyMoatRouteImport } from './routes/notes/the-empathy-moat'
 import { Route as NotesTheEnergyLedgerRouteImport } from './routes/notes/the-energy-ledger'
 import { Route as NotesTheFirstHitIsFreeRouteImport } from './routes/notes/the-first-hit-is-free'
@@ -68,6 +69,11 @@ const NotesTheCuriousCaseOfBuildingRoute =
     path: '/notes/the-curious-case-of-building',
     getParentRoute: () => rootRouteImport,
   } as any)
+const NotesTheDreamMachineRoute = NotesTheDreamMachineRouteImport.update({
+  id: '/notes/the-dream-machine',
+  path: '/notes/the-dream-machine',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const NotesTheEmpathyMoatRoute = NotesTheEmpathyMoatRouteImport.update({
   id: '/notes/the-empathy-moat',
   path: '/notes/the-empathy-moat',
@@ -124,6 +130,7 @@ export interface FileRoutesByFullPath {
   '/lab/refraction': typeof LabRefractionRoute
   '/notes/the-15-minute-rule': typeof NotesThe15MinuteRuleRoute
   '/notes/the-curious-case-of-building': typeof NotesTheCuriousCaseOfBuildingRoute
+  '/notes/the-dream-machine': typeof NotesTheDreamMachineRoute
   '/notes/the-empathy-moat': typeof NotesTheEmpathyMoatRoute
   '/notes/the-energy-ledger': typeof NotesTheEnergyLedgerRoute
   '/notes/the-first-hit-is-free': typeof NotesTheFirstHitIsFreeRoute
@@ -143,6 +150,7 @@ export interface FileRoutesByTo {
   '/lab/refraction': typeof LabRefractionRoute
   '/notes/the-15-minute-rule': typeof NotesThe15MinuteRuleRoute
   '/notes/the-curious-case-of-building': typeof NotesTheCuriousCaseOfBuildingRoute
+  '/notes/the-dream-machine': typeof NotesTheDreamMachineRoute
   '/notes/the-empathy-moat': typeof NotesTheEmpathyMoatRoute
   '/notes/the-energy-ledger': typeof NotesTheEnergyLedgerRoute
   '/notes/the-first-hit-is-free': typeof NotesTheFirstHitIsFreeRoute
@@ -163,6 +171,7 @@ export interface FileRoutesById {
   '/lab/refraction': typeof LabRefractionRoute
   '/notes/the-15-minute-rule': typeof NotesThe15MinuteRuleRoute
   '/notes/the-curious-case-of-building': typeof NotesTheCuriousCaseOfBuildingRoute
+  '/notes/the-dream-machine': typeof NotesTheDreamMachineRoute
   '/notes/the-empathy-moat': typeof NotesTheEmpathyMoatRoute
   '/notes/the-energy-ledger': typeof NotesTheEnergyLedgerRoute
   '/notes/the-first-hit-is-free': typeof NotesTheFirstHitIsFreeRoute
@@ -184,6 +193,7 @@ export interface FileRouteTypes {
     | '/lab/refraction'
     | '/notes/the-15-minute-rule'
     | '/notes/the-curious-case-of-building'
+    | '/notes/the-dream-machine'
     | '/notes/the-empathy-moat'
     | '/notes/the-energy-ledger'
     | '/notes/the-first-hit-is-free'
@@ -203,6 +213,7 @@ export interface FileRouteTypes {
     | '/lab/refraction'
     | '/notes/the-15-minute-rule'
     | '/notes/the-curious-case-of-building'
+    | '/notes/the-dream-machine'
     | '/notes/the-empathy-moat'
     | '/notes/the-energy-ledger'
     | '/notes/the-first-hit-is-free'
@@ -222,6 +233,7 @@ export interface FileRouteTypes {
     | '/lab/refraction'
     | '/notes/the-15-minute-rule'
     | '/notes/the-curious-case-of-building'
+    | '/notes/the-dream-machine'
     | '/notes/the-empathy-moat'
     | '/notes/the-energy-ledger'
     | '/notes/the-first-hit-is-free'
@@ -242,6 +254,7 @@ export interface RootRouteChildren {
   LabRefractionRoute: typeof LabRefractionRoute
   NotesThe15MinuteRuleRoute: typeof NotesThe15MinuteRuleRoute
   NotesTheCuriousCaseOfBuildingRoute: typeof NotesTheCuriousCaseOfBuildingRoute
+  NotesTheDreamMachineRoute: typeof NotesTheDreamMachineRoute
   NotesTheEmpathyMoatRoute: typeof NotesTheEmpathyMoatRoute
   NotesTheEnergyLedgerRoute: typeof NotesTheEnergyLedgerRoute
   NotesTheFirstHitIsFreeRoute: typeof NotesTheFirstHitIsFreeRoute
@@ -310,6 +323,13 @@ declare module '@tanstack/react-router' {
       path: '/notes/the-curious-case-of-building'
       fullPath: '/notes/the-curious-case-of-building'
       preLoaderRoute: typeof NotesTheCuriousCaseOfBuildingRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/notes/the-dream-machine': {
+      id: '/notes/the-dream-machine'
+      path: '/notes/the-dream-machine'
+      fullPath: '/notes/the-dream-machine'
+      preLoaderRoute: typeof NotesTheDreamMachineRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/notes/the-empathy-moat': {
@@ -386,6 +406,7 @@ const rootRouteChildren: RootRouteChildren = {
   LabRefractionRoute: LabRefractionRoute,
   NotesThe15MinuteRuleRoute: NotesThe15MinuteRuleRoute,
   NotesTheCuriousCaseOfBuildingRoute: NotesTheCuriousCaseOfBuildingRoute,
+  NotesTheDreamMachineRoute: NotesTheDreamMachineRoute,
   NotesTheEmpathyMoatRoute: NotesTheEmpathyMoatRoute,
   NotesTheEnergyLedgerRoute: NotesTheEnergyLedgerRoute,
   NotesTheFirstHitIsFreeRoute: NotesTheFirstHitIsFreeRoute,

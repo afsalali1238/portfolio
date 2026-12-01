@@ -26,6 +26,11 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://www.forthe.tech/notes/the-dream-machine</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://www.forthe.tech/notes/the-curious-case-of-building</loc>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
@@ -64,6 +69,21 @@
     <loc>https://www.forthe.tech/notes/the-whatsapp-operating-system</loc>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://www.forthe.tech/works/for-people</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.forthe.tech/works/systems</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://www.forthe.tech/works/experiments</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://www.forthe.tech/works/doomscholar</loc>
